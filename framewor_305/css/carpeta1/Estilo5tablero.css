@@ -1,0 +1,21 @@
+.tablero{
+    width: 400px;
+    height: 400px;
+    border: 2px solid black;
+}
+.file{
+    display: flex;
+    height: 50px;
+
+}
+.blanca{
+    width: 50px;
+    height: 50px;
+    background-color: white;
+}
+
+.negra{
+    width: 50px;
+    height: 50px;
+    background-color: black;
+}
